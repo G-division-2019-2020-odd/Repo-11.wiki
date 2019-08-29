@@ -1,8 +1,13 @@
 # Introduction.
-### Wax carving is the shaping of wax using tools usually associated with machining: rotary tools, saws, files and burins or gravers. Actual knives can be used and most certainly are, but the hardness of the material is such that they are not the ideal tool, generally. 
+### Do you know what is a carving machine??? Basically ,_**Carving**_ is the act of using tools to shape something from a material by a scrapping away portions of that material. The technique can be applied to any  material that is solid enough to hold a form even when pieces have been removed from it, and yet soft enough for portions to be scrapped away with available tools. They are many kinds of carving like Bone carving, Chip carving, Fruit carving, Wood carving, _WAX CARVING_. There is a need for manufacture of a wax carving machine because as we mentioned in abstract section , there are many problems associated to the productions, products manufactured by the machine, and also the battery backup. So, here  information of the manufacture of _wax carving machine_ is been described thoroughly with its designing models, products required for manufacture and the way to manufacture the product.
+***
+
+
+### _**Wax carving**_ is the shaping of wax using tools usually associated with machining: rotary tools, saws, files and burins or gravers. Actual knives can be used and most certainly are, but the hardness of the material is such that they are not the ideal tool, generally. ##
+## Rotary Tools: A rotary tool is a handled power tool with a rotary tip that accepts a variety of attachments for different tasks . Its compact size , versatility ,and speed makes it an appealing alternatively bulky power tools( actuated by an additional power source and mechanism). Sanding drums can be attached for sanding and carving bevels(edge of a structure that is not perpendicular to the faces of the piece). A carbide metal cutting may be used for carving on metal surface, which are used in high speed. But, for wax carving there is no need for tough quality tools, we can use needle files, hand files and rasps that would wear out quickly on metal retain their cutting edges perfectly when kept just for wax carving. A pipe cleaning or scrapping tool can be used for boring holes in wax , as can large reamers used for sheet metal work. Other sources for wax burs are old gears as those found in old alarm clocks .Even gears made of brass are suitable for wax burs .Fortunately clock gears are often mounted on rods ,which means they are ready made for use as in you flex-shaft handpiece. Cruder tools can be used for wax carving. Dremel tools can also used for the process.
+
 ### To carve wax, the proper size and shape of block or tube is chosen, in the preferred hardness, and cut to a rough size, as needed. Then the design is generally drawn or laid out on that, and saws, files or machine tools are used to work the wax into a finished product. The wax is easily taken to a fine finish in the end using a bit of nylon stocking or steel wool. After the wax product is finished, it may be molded or used in the lost wax casting process to create a final cast product.
-![](https://github.com/G-division-2019-2020-odd/Repo-11/blob/master/eng.png)
- 
+ ![](https://github.com/G-division-2019-2020-odd/Repo-11/blob/master/eng.png)
 # EXISTING SOLUTION TO THE PROBLEM.
 ### There are many products in the industries that use various wax carving machines with various features. But these machines are not well-conditioned and are not being serviced properly due to which machine loses its durability and finally the production moves into a decremental stage. Also, nowadays, the machines are running without a battery backup which again leads to low production of the materials(needs).
 
@@ -14,3 +19,5 @@
 ## machinable wax
 ![](https://github.com/G-division-2019-2020-odd/Repo-11/blob/master/eng3.png)
 (https://www.youtube.com/watch?v=e1tU4tLypBU)
+
+***
