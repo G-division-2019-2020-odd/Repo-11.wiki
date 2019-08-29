@@ -10,3 +10,6 @@
 ## wax carving by 4axis CNC router machine.
 ![](https://github.com/G-division-2019-2020-odd/Repo-11/blob/master/eng2.png)
 ### [waz carving by 4axis CNC router machine](https://www.youtube.com/watch?reload=9&v=-CpudjJcXkI)
+
+## machinable wax
+[machinable wax](https://www.youtube.com/watch?v=e1tU4tLypBU)
