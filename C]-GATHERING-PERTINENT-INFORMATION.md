@@ -7,4 +7,6 @@
 ### There are many products in the industries that use various wax carving machines with various features. But these machines are not well-conditioned and are not being serviced properly due to which machine loses its durability and finally the production moves into a decremental stage. Also, nowadays, the machines are running without a battery backup which again leads to low production of the materials(needs).
 
 # DIY Projects on wax carving machine.
+## wax carving by 4axis CNC router machine.
+![](https://github.com/G-division-2019-2020-odd/Repo-11/blob/master/eng2.png)
 ### [waz carving by 4axis CNC router machine](https://www.youtube.com/watch?reload=9&v=-CpudjJcXkI)
