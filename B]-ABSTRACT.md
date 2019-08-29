@@ -3,6 +3,6 @@
 
 # MERITS OF THE WAX CARVING MACHINE.
 ##  The merits of wax carving machine are as follows:
-### * increases the production.
-### * time consumption is less.
-### * there is no chance for inaccuracy and misinterpretation.
+### * Increases the production.
+### * Time consumption is less.
+### * There is no chance for inaccuracy and misinterpretation.
