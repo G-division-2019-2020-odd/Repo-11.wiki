@@ -18,6 +18,7 @@
 
 ## machinable wax
 ![](https://github.com/G-division-2019-2020-odd/Repo-11/blob/master/eng3.png)
-[machinable wax](https://www.youtube.com/watch?v=e1tU4tLypBU)
+### [machinable wax](https://www.youtube.com/watch?v=e1tU4tLypBU)
 
-***
+
+
