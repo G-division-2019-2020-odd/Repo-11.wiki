@@ -23,3 +23,22 @@
 ## 5AXISMAKER-SCULPTURE-Milling machinable wax
 ![](https://github.com/G-division-2019-2020-odd/Repo-11/blob/master/eng.png)
 ### [5axismaker-sculpture](https://www.youtube.com/watch?v=ZluDCMUvTkM&feature=youtu.be)
+|SI No.|Components/Parts used|Mechanism/Working Principle Identified|Links|
+|------|---------------------|--------------------------------------|-----|
+|1|Arduino Mega 2560+USB cable|
+|2|IR sensor module|
+|3|60 or 30 RPM DC geared motor|
+|4|2 Channel relay module|
+|5|Potentiometer|
+|6|Breadboard 440 pts|
+|7|Wire stripper|
+|8|Single stranded wire pocket|
+|9|LED assorted color|
+|10|Toy servo SG90|
+|11|Stepper motor 28BYJ48 5 volts|
+|12|Stepper motor driver module ULN2003|
+|13|Jumper wire Male to Female and Female to Female|
+|14|12 volt 2 Amp Adapter|
+|15|7805 IC |
+|16|Resistor box|
+ 
