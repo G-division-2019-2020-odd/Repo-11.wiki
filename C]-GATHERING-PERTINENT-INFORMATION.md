@@ -25,7 +25,7 @@
 ### [5axismaker-sculpture](https://www.youtube.com/watch?v=ZluDCMUvTkM&feature=youtu.be)
 |SI No.|Components/Parts used|Mechanism/Working Principle Identified|Links|
 |------|---------------------|--------------------------------------|-----|
-|1|Arduino Mega 2560+USB cable|
+|1|Arduino Mega 2560+USB cable|prapti
 |2|IR sensor module|
 |3|60 or 30 RPM DC geared motor|
 |4|2 Channel relay module|
