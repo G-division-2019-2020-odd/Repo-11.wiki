@@ -24,9 +24,9 @@
 ![](https://github.com/G-division-2019-2020-odd/Repo-11/blob/master/eng.png)
 ### [5axismaker-sculpture](https://www.youtube.com/watch?v=ZluDCMUvTkM&feature=youtu.be)
 |SI No.|Components/Parts used|Mechanism/Working Principle Identified|Links|
-|------|---------------------|------------------------------|--------------------|
-|1|Arduino Mega 2560+USB cable| Microcontroller board based   [Arduino Mega 2560]                                                                         (https://www.theengineeringprojects.com/2018/06/introduction-to-arduino-mega-2560.html)
-                                                 
+|------|---------------------|------------------------------|-----------------------------------------------------------|
+|1|Arduino Mega 2560+USB cable| Microcontroller board based [arduino](https://www.elprocus.com/arduino-basics-and-design/) 
+                                on Atmega 2560
 |2|IR sensor module|
 |3|60 or 30 RPM DC geared motor|
 |4|2 Channel relay module|
