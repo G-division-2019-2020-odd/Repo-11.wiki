@@ -27,8 +27,8 @@
 |------|---------------------|------------------------------|-----------------------------------------------------------|
 |1|Arduino Mega 2560+USB cable| ADK ATmega 2560 microcontroller|[2560](http://www.mantech.co.za/datasheets/products/A000047.pdf)|
 |2|IR sensor module|
-|3|60 or 30 RPM DC geared motor|
-|4|2 Channel relay module|
+|3|60 or 30 RPM DC geared motor| electromagnetic induction| -| 
+|4|2 Channel relay module| electromagnetic induction| -| 
 |5|Potentiometer|
 |6|Breadboard 440 pts|
 |7|Wire stripper|
