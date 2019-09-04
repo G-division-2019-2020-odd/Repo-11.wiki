@@ -1,4 +1,4 @@
-![Mega 2560](https://github.com/G-division-2019-2020-odd/Repo-11/blob/master/A000067_iso_both.jpg)# Introduction.
+# Introduction.
 ### Do you know what is a carving machine??? Basically ,_**Carving**_ is the act of using tools to shape something from a material by a scrapping away portions of that material. The technique can be applied to any  material that is solid enough to hold a form even when pieces have been removed from it, and yet soft enough for portions to be scrapped away with available tools. They are many kinds of carving like Bone carving, Chip carving, Fruit carving, Wood carving, _WAX CARVING_. There is a need for manufacture of a wax carving machine because as we mentioned in abstract section , there are many problems associated to the productions, products manufactured by the machine, and also the battery backup. So, here  information of the manufacture of _wax carving machine_ is been described thoroughly with its designing models, products required for manufacture and the way to manufacture the product.
 ***
 
