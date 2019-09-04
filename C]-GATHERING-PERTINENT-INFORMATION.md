@@ -48,19 +48,19 @@
 ## Table 2 Cost Of the components/materials used
 |Sl.no|Components |Retail Price(Rs.)|Online Price(Rs.)|
 |-----|-----------|-----------------|-----------------|
-|1|Arduino Mega 2560+ USB cable|
-|2|IR sensor module|
-|3|60 or 30 RPM geared DC motor|
-|4| 2 channel relay module|
-|5|Potentiometer|
+|1|Arduino Mega 2560+ USB cable|999|749|
+|2|IR sensor module|299|249|
+|3|60 or 30 RPM geared DC motor|82|65|
+|4| 2 channel relay module|100|98|
+|5|Potentiometer|199|149|
 |6|Breadboard 440 pts|
-|7|Wire Stripper|
+|7|Wire Stripper|50|50|
 |8|Single stranded wire pocket|
 |9|LED assorted color|
 |10|Toy servo SG90|
 |11|Stepper motor 28BYJ48 5 volts|
 |12|Stepper motor driver module ULN2003|
-|13|Jumper wire Male to Female and Female to Female|
+|13|Jumper wire Male to Female and Female to Female|159|199|
 |14|12 volt 2 Amp Adapter|
 |15|7805 IC |
 |16|Resistor box|
