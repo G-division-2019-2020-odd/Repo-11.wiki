@@ -31,5 +31,15 @@
 ### c. machine should be eco-friendly.
 ### d. machine should be durable.
 ### e. machine should be portable.
+## Identify client's objective
+|SL.no|Client's objectives|
+|-----|-------------------|
+|1|Safe|
+|2|Affordable|
+|3|Durable|
+|4|Eco-friendly|
 
-## 
+
+## Version 1.1. Design a wax carving machine for the client which must be safe, affordable,eco- friendly and durable.
+
+##
