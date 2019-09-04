@@ -50,3 +50,11 @@
 |Eco-friendly|
 |Durable|
 
+## 1.2. Identify the constraints
+1. Cost of the machine must be around 5000-8000 Rs.
+2. Weight of the machine must be approximately 8-9 kg .
+
+### Design a wax carving machine for the client which must be safe, affordable, eco-friendly and durable.The machine must cost around 5000-8000 and should weigh approximately 8-9 kgs .
+
+### Design a wax carving machine for the client which must be safe,affordable, eco-friendly and durable. The machine must cost around 5000-8000 Rs and weigh approximately 8-9 kgs. It should have a Bluetooth connectivity for the machine to work automatically,for entertainment a music system and should have aesthetic view.
+
