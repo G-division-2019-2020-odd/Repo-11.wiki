@@ -23,15 +23,38 @@
 ## 5AXISMAKER-SCULPTURE-Milling machinable wax
 ![](https://github.com/G-division-2019-2020-odd/Repo-11/blob/master/eng.png)
 ### [5axismaker-sculpture](https://www.youtube.com/watch?v=ZluDCMUvTkM&feature=youtu.be)
+## Table 1 Information Collected By Various Resources
 |SI No.|Components/Parts used|Mechanism/Working Principle Identified|Links|
 |------|---------------------|------------------------------|-----------------------------------------------------------|
 |1|Arduino Mega 2560+USB cable| ADK ATmega 2560 microcontroller|[2560](http://www.mantech.co.za/datasheets/products/A000047.pdf)|
 |2|IR sensor module|
 |3|60 or 30 RPM DC geared motor| electromagnetic induction| -| 
 |4|2 Channel relay module| electromagnetic induction| -| 
+|5|Potentiometer| Measure electric potential|
+|6|Breadboard 440 pts|Prototyping of electronics|
+|7|Wire stripper|
+|8|Single stranded wire pocket|
+|9|LED assorted color|
+|10|Toy servo SG90|Operates voltage and speed|
+|11|Stepper motor 28BYJ48 5 volts|
+|12|Stepper motor driver module ULN2003|
+|13|Jumper wire Male to Female and Female to Female|
+|14|12 volt 2 Amp Adapter|
+|15|7805 IC |
+|16|Resistor box|
+
+## Cost Estimation:
+
+## Table 2 Cost Of the components/materials used
+|Sl.no|Components |Retail Price(Rs.)|Online Price(Rs.)|
+|-----|-----------|-----------------|-----------------|
+|1|Arduino Mega 2560+ USB cable|
+|2|IR sensor module|
+|3|60 or 30 RPM geared DC motor|
+|4| 2 channel relay module|
 |5|Potentiometer|
 |6|Breadboard 440 pts|
-|7|Wire stripper|
+|7|Wire Stripper|
 |8|Single stranded wire pocket|
 |9|LED assorted color|
 |10|Toy servo SG90|
@@ -41,6 +64,7 @@
 |14|12 volt 2 Amp Adapter|
 |15|7805 IC |
 |16|Resistor box|
+
 
 ## Arduino Mega 2560+ USB cable
 ### The Arduino MEGA 2560 is designed for projects that require more I/O llines, more sketch memory and more RAM. With 54 digital I/O pins, 16 analog inputs and a larger space for your sketch it is the recommended board for 3D printers and robotics projects. This gives your projects plenty of room and opportunities maintaining the simplicity and effectiveness of the Arduino platform. This document explains how to connect your Mega2560 board to the computer and upload your first sketch.
