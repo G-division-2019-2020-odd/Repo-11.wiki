@@ -18,4 +18,16 @@
 |9| Can the left over wax be reused or not|  |
 |10|   |   |
 
+## Following was the information obtained through the basic reasearch and client interaction.
+|S.No| Observations| Requirements|
+|------|----------------------------|----------------------------|
+|1|What should be the cost of the machine| 5000|
+|2| What should be the weight of the machine| 3-4 Kg|
+|3| What 
 
+## 1.1 Prepare a list of design objectives.
+### a. machine should be safe.
+### b. machine should be affordable.
+### c. machine should be eco-friendly.
+### d. machine should be durable.
+### e. machine should be portable.
