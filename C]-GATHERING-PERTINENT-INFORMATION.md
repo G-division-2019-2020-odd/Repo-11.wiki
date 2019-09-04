@@ -1,4 +1,4 @@
-# Introduction.
+![Mega 2560](https://github.com/G-division-2019-2020-odd/Repo-11/blob/master/A000067_iso_both.jpg)# Introduction.
 ### Do you know what is a carving machine??? Basically ,_**Carving**_ is the act of using tools to shape something from a material by a scrapping away portions of that material. The technique can be applied to any  material that is solid enough to hold a form even when pieces have been removed from it, and yet soft enough for portions to be scrapped away with available tools. They are many kinds of carving like Bone carving, Chip carving, Fruit carving, Wood carving, _WAX CARVING_. There is a need for manufacture of a wax carving machine because as we mentioned in abstract section , there are many problems associated to the productions, products manufactured by the machine, and also the battery backup. So, here  information of the manufacture of _wax carving machine_ is been described thoroughly with its designing models, products required for manufacture and the way to manufacture the product.
 ***
 
@@ -45,6 +45,7 @@
 ## Arduino Mega 2560+ USB cable
 ### The Arduino MEGA 2560 is designed for projects that require more I/O llines, more sketch memory and more RAM. With 54 digital I/O pins, 16 analog inputs and a larger space for your sketch it is the recommended board for 3D printers and robotics projects. This gives your projects plenty of room and opportunities maintaining the simplicity and effectiveness of the Arduino platform. This document explains how to connect your Mega2560 board to the computer and upload your first sketch.
 ### Connect your Mega2560 board with an A B USB cable; sometimes this cable is called a USB printer cable
+![Mega 2560](https://github.com/G-division-2019-2020-odd/Repo-11/blob/master/A000067_iso_both.jpg)
 
 
 
