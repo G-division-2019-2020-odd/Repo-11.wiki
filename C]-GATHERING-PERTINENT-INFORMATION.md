@@ -49,6 +49,22 @@
 ![Mega 2560](https://github.com/G-division-2019-2020-odd/Repo-11/blob/master/A000067_iso_both.jpg)
 ### The USB connection with the PC is necessary to program the board and not just to power it up. The Mega2560 automatically draw power from either the USB or an external power supply. Connect the board to your computer using the USB cable. The green power LED (labelled PWR) should go on.
 
+## IR sensor module.
+### Features:
+### * 5VDC Operating voltage
+
+### * I/O pins are 5V and 3.3V compliant
+
+### * Range: Up to 20cm
+
+### * Adjustable Sensing range
+
+### * Built-in Ambient Light Sensor
+
+### * 20mA supply current
+
+### * Mounting hole
+
 
 
 
