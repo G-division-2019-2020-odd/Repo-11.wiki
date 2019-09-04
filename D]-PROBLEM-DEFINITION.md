@@ -16,7 +16,7 @@
 |7| What should be the batter life of the machine|  |
 |8| What kind of wax should be used for sculpting|  |
 |9| Can the left over wax be reused or not|  |
-|10|   |   |
+|10| The wax used in the machine must be in different colours or in a single colour?  |   |
 
 ## Following was the information obtained through the basic reasearch and client interaction.
 |S.No| Observations| Requirements|
@@ -49,3 +49,4 @@
 |Affordable|
 |Eco-friendly|
 |Durable|
+
