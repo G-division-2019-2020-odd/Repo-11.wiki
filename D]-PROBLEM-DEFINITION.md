@@ -42,4 +42,10 @@
 
 ## Version 1.1. Design a wax carving machine for the client which must be safe, affordable,eco- friendly and durable.
 
-##
+## Pair wise comparison chart(PCC)
+|×|Safe|Affordable|Eco-friendly|Durable|
+|-|----|----------|------------|-------|
+|Safe|
+|Affordable|
+|Eco-friendly|
+|Durable|
