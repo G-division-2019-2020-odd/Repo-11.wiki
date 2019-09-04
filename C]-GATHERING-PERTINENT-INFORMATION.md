@@ -47,6 +47,9 @@
 ### Connect your Mega2560 board with an A B USB cable; sometimes this cable is called a USB printer cable
 
 ![Mega 2560](https://github.com/G-division-2019-2020-odd/Repo-11/blob/master/A000067_iso_both.jpg)
+### The USB connection with the PC is necessary to program the board and not just to power it up. The Mega2560 automatically draw power from either the USB or an external power supply. Connect the board to your computer using the USB cable. The green power LED (labelled PWR) should go on.
+
+
 
 
 
