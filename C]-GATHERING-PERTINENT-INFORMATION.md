@@ -95,7 +95,8 @@
 ### * wheel encoder
 
 ## DC geared motor.
-### A Direct Current (DC) motor is a rotating electrical device that converts direct current, of electrical energy, into mechanical energy. An Inductor (coil) inside the DC motor produces a magnetic field that creates rotary motion as DC voltage is applied to its terminal. Inside the motor is an iron shaft, wrapped in a coil of wire. This shaft contains two fixed, North and South, magnets on both sides which causes both a repulsive and attractive force, in turn, producing torque. ISL Products designs and manufactures both brushed DC motors and brushless DC motors.  We tailor our DC motors size and performance to meet your desired specs. Need help determining the right motor for your application? Check out our Motor Selection Tool.
+### A Direct Current (DC) motor is a rotating electrical device that converts direct current, of electrical energy, into mechanical energy. An Inductor (coil) inside the DC motor produces a magnetic field that creates rotary motion as DC voltage is applied to its terminal. Inside the motor is an iron shaft, wrapped in a coil of wire. This shaft contains two fixed, North and South, magnets on both sides which causes both a repulsive and attractive force, in turn, producing torque. ISL Products designs and manufactures both brushed DC motors and brushless DC motors.  We tailor our DC motors size and performance to meet your desired specs. 
+![DC Motor](https://github.com/G-division-2019-2020-odd/Repo-11/blob/master/Fig-1-2-768x344.png)
 
 
 
