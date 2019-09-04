@@ -113,6 +113,16 @@
 ### When engaged, a compound automatic wire stripper first simultaneously grips the wire in one side and in the other side closes its shaped blades cutting the insulation around the conductor. After the sides have completed their strokes the two sides of the mechanism spread apart to push the cut tube of insulation from the end of the conductor. To use it, one simply places the wire in the jaws at the cutting slot matching the size of the conductor and squeezes the handles together. This device allows even a novice to strip most wires very quickly. The compound automatic wire stripper's cutter must be short, because it causes the jaws to twist, as described by Wood in the 1943 patent. All wire strippers are inherently limited to those wire sizes the cutting jaw notches will accommodate. A compound automatic wire stripper's short cutter limits it to fewer notches and a smaller range of wire sizes than most other types of wire strippers. The accuracy of the cutting blade opening determines the smallest conductor that can be reliably stripped. If the cutter opening is to small it will impinge on the conductor causing excess friction and more tension than the wire can withstand. If the cutter opening is too large the tension required to tear the remaining annulus of uncut insulation may be greater than the wire can withstand. Some models have an adjustable grip tension, to adjust the clamping force of the gripping jaw. The knob below the jaw on the yellow automatic strippers in the image below is a grip tension adjustment. Although in principle applicable to wire of any size, compound automatic wire strippers that are widely available have cutters that can accommodate conductors in a range of sizes no larger than 8 AWG nor smaller than 26 AWG, but not the entire range.
 ![wire striper](https://github.com/G-division-2019-2020-odd/Repo-11/blob/master/220px-Wire_strippers_5.jpg)
 
+## Toy Servo SG90
+### It is tiny and lightweight with high output power. This servo can rotate approximately 180 degrees (90 in each direction), and works just like the standard kinds but smaller. You can use any servo code, hardware or library to control these servos.It comes with a 3 horns (arms) and hardware.
+
+### Speifications:
+### * Operating voltage: 4.8 V (~5V)
+### * Operating speed: 0.1 s/60 degree
+### * Stall torque: 1.8 kgf·cm
+### * Dead band width: 10 µs
+### * Temperature range: 0 ºC – 55 ºC
+
 
 
 
