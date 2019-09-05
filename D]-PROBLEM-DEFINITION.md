@@ -2,7 +2,7 @@
 ## Case study
 ### 1. Need statement: Wax carving machine.
 ### 2. Designer: Shantaveer P Hiremath(703), Prapti Kamate(740), Puneet Savalgi(704), Rohit Nagnur(728).
-### 3. Client:
+### 3. Client: Raghuraj Adi
 ### 4. Users: Industrialists.
 
 |S.NO| QUESTIONS | Answers| Functions| Objectives| Constraints|
