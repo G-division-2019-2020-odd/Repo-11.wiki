@@ -43,8 +43,8 @@
 |4|User-friendly|
 
 
-## 
-### Version 1.1. Design a wax carving machine for the client which must be safe, portable, user-friendly and vertically designing. 
+## Version 1.1.
+###  Design a wax carving machine for the client which must be safe, portable, user-friendly and vertically designing. 
 
 ## Pair wise comparison chart(PCC)
 |×|Safe|Portable|User-friendly| Vertically designing|
