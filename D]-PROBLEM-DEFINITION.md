@@ -2,12 +2,12 @@
 ## Case study
 ### 1. Need statement: Wax carving machine.
 ### 2. Designer: Shantaveer P Hiremath(703), Prapti Kamate(740), Puneet Savalgi(704), Rohit Nagnur(728).
-### 3. Client:
+### 3. Client: Raghuvendra
 ### 4. Users: Industrialists.
 
 |S.NO| QUESTIONS | Answers| Functions| Objectives| Constraints|
 |------|---------|--------|----------|-----------|------------|
-|1| How should be the movement of the machine| Vertically designing|
+|1| How should be the movement of the machine| Vertically designing|[*]|
 |2|What should be the weight of the machine|2-3kgs |
 |3| What should be the cost of the wax carving machine| Rs. 4000 |
 |4| Should the machine run on electricity or battery or if necessary both|  Electricity  |
@@ -53,8 +53,8 @@
 ||
 
 ## 1.2. Identify the constraints
-1. Cost of the machine must be around 4000 Rs.
-2. Weight of the machine must be approximately 2-3 kg .
+### 1. Cost of the machine must be around 4000 Rs.
+### 2. Weight of the machine must be approximately 2-3 kg .
 
 ### Version 1.2. Design a wax carving machine for the client which must be safe, affordable, eco-friendly .The machine must cost around Rs. 4000 and should weigh approximately 2-3 kgs .
 
