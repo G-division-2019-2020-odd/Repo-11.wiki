@@ -57,7 +57,9 @@
 1. Cost of the machine must be around 4000 Rs.
 2. Weight of the machine must be approximately 2-3 kg .
 
-### Version 1.2. Design a wax carving machine for the client which must be safe, affordable, eco-friendly .The machine must cost around Rs. 4000 and should weigh approximately 2-3 kgs .
+## Version 1.2.
+###  Design a wax carving machine for the client which must be safe, affordable, eco-friendly .The machine must cost around Rs. 4000 and should weigh approximately 2-3 kgs .
 
-### Version1.3. Design a wax carving machine for the client which must be safe,vertically designed, user-friendly and durable. The machine must cost around  Rs 4000 and weigh approximately 2-3 kgs. It should have a Bluetooth connectivity for the machine to work automatically, .
+## Version1.3. 
+### Design a wax carving machine for the client which must be safe,vertically designed, user-friendly and durable. The machine must cost around  Rs 4000 and weigh approximately 2-3 kgs. It should have a Bluetooth connectivity for the machine to work automatically, .
 
