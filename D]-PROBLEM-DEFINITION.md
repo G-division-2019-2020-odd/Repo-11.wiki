@@ -7,7 +7,7 @@
 
 |S.NO| QUESTIONS | Answers| Functions| Objectives| Constraints|
 |------|---------|--------|----------|-----------|------------|
-|1| How should be the movement of the machine| Vertically designing|[*]|
+|1| How should be the movement of the machine| Vertically designing|[x]|
 |2|What should be the weight of the machine|2-3kgs |
 |3| What should be the cost of the wax carving machine| Rs. 4000 |
 |4| Should the machine run on electricity or battery or if necessary both|  Electricity  |
