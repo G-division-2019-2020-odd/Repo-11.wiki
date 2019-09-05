@@ -2,12 +2,12 @@
 ## Case study
 ### 1. Need statement: Wax carving machine.
 ### 2. Designer: Shantaveer P Hiremath(703), Prapti Kamate(740), Puneet Savalgi(704), Rohit Nagnur(728).
-### 3. Client: Raghuvendra
+### 3. Client:
 ### 4. Users: Industrialists.
 
 |S.NO| QUESTIONS | Answers| Functions| Objectives| Constraints|
 |------|---------|--------|----------|-----------|------------|
-|1| How should be the movement of the machine| Vertically designing|[x]|
+|1| How should be the movement of the machine| Vertically designing|
 |2|What should be the weight of the machine|2-3kgs |
 |3| What should be the cost of the wax carving machine| Rs. 4000 |
 |4| Should the machine run on electricity or battery or if necessary both|  Electricity  |
@@ -19,6 +19,7 @@
 |10| How many types of design or patterns are required for carving | Two types of patterns|
 |11| What must be dimensions of the machine| 2 feet X 2feet X 2feet|
 |12| Whether the machine should be portable or not| Yes , it should be portable|
+|13| Does the machine require any Bluetooth connection for 'on' or 'off'||
 
 ## Following was the information obtained through the basic reasearch and client interaction.
 |S.No| Observations| Requirements|
@@ -29,36 +30,34 @@
 
 ## 1.1 Prepare a list of design objectives.
 ### a. machine should be safe.
-### b. machine should be affordable.
-### c. machine should be eco-friendly.
+### b. machine should be .
+### c. machine should be user-friendly.
 ### d.  machine should be portable.
 
 ## Identify client's objective
 |SL.no|Client's objectives|
 |-----|-------------------|
 |1|Safe|
-|2|Affordable|
-|3|
-|4|Eco-friendly|
+|2|Vertically designing|
+|3|Portable|
+|4|User-friendly|
 
 
 ## Version 1.1. Design a wax carving machine for the client which must be safe, affordable,eco- friendly and durable.
 
 ## Pair wise comparison chart(PCC)
-|×|Safe|Affordable|Eco-friendly||
+|×|Safe|Portable|User-friendly| Vertically designing|
 |-|----|----------|------------|-------|
-|Safe|
-|Portable|
-|User-friendly|
-||
+|Safe| *| 1|1|1|
+|Portable|0|*|0|1|
+|User-friendly|0|1|*|1|
+|Vertically designing|0|0|0|*|
 
 ## 1.2. Identify the constraints
-### 1. Cost of the machine must be around 4000 Rs.
-### 2. Weight of the machine must be approximately 2-3 kg .
+1. Cost of the machine must be around 4000 Rs.
+2. Weight of the machine must be approximately 2-3 kg .
 
-##  Version 1.2.
-###  Design a wax carving machine for the client which must be safe, affordable, eco-friendly .The machine must cost around Rs. 4000 and should weigh approximately 2-3 kgs .
+### Version 1.2. Design a wax carving machine for the client which must be safe, affordable, eco-friendly .The machine must cost around Rs. 4000 and should weigh approximately 2-3 kgs .
 
-##  Version1.3. 
-### Design a wax carving machine for the client which must be safe,affordable, eco-friendly and durable. The machine must cost around  Rs 4000 and weigh approximately 2-3 kgs. It should have a Bluetooth connectivity for the machine to work automatically,for entertainment a music system and should have aesthetic view.
+### Version1.3. Design a wax carving machine for the client which must be safe,vertically designed, user-friendly and durable. The machine must cost around  Rs 4000 and weigh approximately 2-3 kgs. It should have a Bluetooth connectivity for the machine to work automatically, .
 
