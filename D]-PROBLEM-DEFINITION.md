@@ -5,56 +5,58 @@
 ### 3. Client:
 ### 4. Users: Industrialists.
 
-|S.NO| QUESTIONS | QUESTION HELPS THE DESIGNER TO|
-|------|-------------------------------------------|-------------------------|
-|1| How should be the movement of the machine| establishes clients objective|
-|2|What are the materials used in the making of the wax machine| |
-|3|What should be the weight of the machine|  |
-|4| What should be the cost of the wax carving machine| identify constraints |
-|5| Should the machine run on electricity or battery or if necessary both|  |
-|6| Should the battery be internal or external|  |
-|7| What should be the batter life of the machine|  |
-|8| What kind of wax should be used for sculpting|  |
-|9| Can the left over wax be reused or not|  |
-|10| The wax used in the machine must be in different colours or in a single colour?  |   |
+|S.NO| QUESTIONS | Answers| Functions| Objectives| Constraints|
+|------|---------|--------|----------|-----------|------------|
+|1| How should be the movement of the machine| Vertically designing|
+|2|What should be the weight of the machine|2-3kgs |
+|3| What should be the cost of the wax carving machine| Rs. 4000 |
+|4| Should the machine run on electricity or battery or if necessary both|  Electricity  |
+|5| Should the battery be internal or external| External |
+|6| What kind of wax should be used for sculpting| General wax  |
+|7| Can the left over wax be reused or not| Collected in a container   |
+|8| The wax used in the machine must be in different colours or in a single colour?  | Single colour  |
+|9| Is there any need of indication after the process or it will be done manually | Yes , a indication is needed after the process |
+|10| How many types of design or patterns are required for carving | Two types of patterns|
+|11| What must be dimensions of the machine| 2 feet X 2feet X 2feet|
+|12| Whether the machine should be portable or not| Yes , it should be portable|
 
 ## Following was the information obtained through the basic reasearch and client interaction.
 |S.No| Observations| Requirements|
 |------|----------------------------|----------------------------|
 |1|What should be the cost of the machine| 5000|
 |2| What should be the weight of the machine| 3-4 Kg|
-|3| What must be the area occupied by machine?|around 3×3 foot|
+|3| What must be the area occupied by machine?|around 2X2 foot|
 
 ## 1.1 Prepare a list of design objectives.
 ### a. machine should be safe.
 ### b. machine should be affordable.
 ### c. machine should be eco-friendly.
-### d. machine should be durable.
-### e. machine should be portable.
+### d.  machine should be portable.
+
 ## Identify client's objective
 |SL.no|Client's objectives|
 |-----|-------------------|
 |1|Safe|
 |2|Affordable|
-|3|Durable|
+|3|
 |4|Eco-friendly|
 
 
 ## Version 1.1. Design a wax carving machine for the client which must be safe, affordable,eco- friendly and durable.
 
 ## Pair wise comparison chart(PCC)
-|×|Safe|Affordable|Eco-friendly|Durable|
+|×|Safe|Affordable|Eco-friendly||
 |-|----|----------|------------|-------|
 |Safe|
-|Affordable|
-|Eco-friendly|
-|Durable|
+|Portable|
+|User-friendly|
+||
 
 ## 1.2. Identify the constraints
-1. Cost of the machine must be around 5000-8000 Rs.
-2. Weight of the machine must be approximately 8-9 kg .
+1. Cost of the machine must be around 4000 Rs.
+2. Weight of the machine must be approximately 2-3 kg .
 
-### Design a wax carving machine for the client which must be safe, affordable, eco-friendly and durable.The machine must cost around 5000-8000 and should weigh approximately 8-9 kgs .
+### Version 1.2. Design a wax carving machine for the client which must be safe, affordable, eco-friendly .The machine must cost around Rs. 4000 and should weigh approximately 2-3 kgs .
 
-### Design a wax carving machine for the client which must be safe,affordable, eco-friendly and durable. The machine must cost around 5000-8000 Rs and weigh approximately 8-9 kgs. It should have a Bluetooth connectivity for the machine to work automatically,for entertainment a music system and should have aesthetic view.
+### Version1.3. Design a wax carving machine for the client which must be safe,affordable, eco-friendly and durable. The machine must cost around  Rs 4000 and weigh approximately 2-3 kgs. It should have a Bluetooth connectivity for the machine to work automatically,for entertainment a music system and should have aesthetic view.
 
