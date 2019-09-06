@@ -22,6 +22,8 @@
 |13| Does the machine require any Bluetooth connection for 'on' or 'off'| Yes, Bluetooth connection is required |Yes|No|No|
 |14|How much time should the machine take to carve|Minimum amount of time|No|Yes|No|
 |15|What should be minimum age to handle the machine|17 years|No|No|Yes|
+|16|What must be the service period of the machine (6 months or 1 year)|1 year|| | | Yes|
+
 
 
 ## Following was the information obtained through the basic reasearch and client interaction.
