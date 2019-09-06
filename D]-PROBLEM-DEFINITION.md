@@ -7,19 +7,19 @@
 
 |S.NO| QUESTIONS | Answers| Functions| Objectives| Constraints|
 |------|---------|--------|----------|-----------|------------|
-|1| How should be the movement of the machine| Vertically designing|
-|2|What should be the weight of the machine|2-3kgs |
-|3| What should be the cost of the wax carving machine| Rs. 4000 |
-|4| Should the machine run on electricity or battery or if necessary both|  Electricity  |
-|5| Should the battery be internal or external| External |
-|6| What kind of wax should be used for sculpting| General wax  |
-|7| Can the left over wax be reused or not| Collected in a container   |
+|1| How should be the movement of the machine| Vertically designing|No|Yes|No|
+|2|What should be the weight of the machine|2-3kgs |No|No|Yes|
+|3| What should be the cost of the wax carving machine| Rs. 4000 |No|No|Yes|
+|4| Should the machine run on electricity or battery or if necessary both|  Electricity  |No|Yes|No|
+|5| Should the battery be internal or external| External |No|Yes|No|
+|6| What kind of wax should be used for sculpting| General wax  |No|No|Yes|
+|7| Can the left over wax be reused or not| Collected in a container   |Yes|No|No|
 |8| The wax used in the machine must be in different colours or in a single colour?  | Single colour  |
-|9| Is there any need of indication after the process or it will be done manually | Yes , a indication is needed after the process |
-|10| How many types of design or patterns are required for carving | Two types of patterns|
-|11| What must be dimensions of the machine| 2 feet X 2feet X 2feet|
-|12| Whether the machine should be portable or not| Yes , it should be portable|
-|13| Does the machine require any Bluetooth connection for 'on' or 'off'||
+|9| Is there any neYes|ed of indication after the process or it will be done manually | Yes , a indication is needed after the process |Yes|No|No|
+|10| How many types of design or patterns are required for carving | Two types of patterns|No|Yes|No|
+|11| What must be dimensions of the machine| 2 feet X 2feet X 2feet|No|No|Yes|
+|12| Whether the machine should be portable or not| Yes , it should be portable|No|Yes|No|
+|13| Does the machine require any Bluetooth connection for 'on' or 'off'||Yes|No|No|
 
 ## Following was the information obtained through the basic reasearch and client interaction.
 |S.No| Observations| Requirements|
@@ -62,5 +62,5 @@
 ###  Design a wax carving machine for the client which must be safe, affordable, eco-friendly .The machine must cost around Rs. 4000 and should weigh approximately 2-3 kgs .
 
 ## Version1.3. 
-### Design a wax carving machine for the client which must be safe,vertically designed, user-friendly and durable. The machine must cost around  Rs 4000 and weigh approximately 2-3 kgs. It should have a Bluetooth connectivity for the machine to work automatically, .
+### Design a wax carving machine for the client which must be safe,vertically designed, user-friendly and durable. The machine must cost around  Rs 4000 and weigh approximately 2-3 kgs. It should have a Bluetooth connectivity for the machine to work automatically,indication after process,collection must be done in container and it should be aesthetic for view..
 
