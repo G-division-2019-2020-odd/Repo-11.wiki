@@ -30,7 +30,7 @@
 
 ## 1.1 Prepare a list of design objectives.
 ### a. machine should be safe.
-### b. machine should be .
+### b. machine should be vertically designing .
 ### c. machine should be user-friendly.
 ### d.  machine should be portable.
 
