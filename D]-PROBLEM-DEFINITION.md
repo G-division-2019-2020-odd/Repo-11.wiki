@@ -15,7 +15,7 @@
 |6| What kind of wax should be used for sculpting| General wax  |No|No|Yes|
 |7| Can the left over wax be reused or not| Collected in a container   |Yes|No|No|
 |8| The wax used in the machine must be in different colours or in a single colour?  | Single colour  |No|Yes|No|
-|9| Is there any neYes|ed of indication after the process or it will be done manually | Yes , a indication is needed after the process |Yes|No|No|
+|9| Is there any need of indication after the process or it will be done manually | Yes , a indication is needed after the process |Yes|No|No|
 |10| How many types of design or patterns are required for carving | Two types of patterns|No|Yes|No|
 |11| What must be dimensions of the machine| 2 feet X 2feet X 2feet|No|No|Yes|
 |12| Whether the machine should be portable or not| Yes , it should be portable|No|Yes|No|
