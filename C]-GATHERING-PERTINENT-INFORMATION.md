@@ -108,6 +108,7 @@
 ### Photodiode’s series resistor voltage drop < Threshold voltage = Opamp output is Low
 
 ### When Opamp's output is high the LED at the Opamp output terminal turns ON (Indicating the detection of Object).
+![LM358](https://github.com/G-division-2019-2020-odd/Repo-11/blob/master/l358.png)
 
 ## Variable Resistor
 
