@@ -37,7 +37,12 @@
 ### a. machine should be safe.
 ### b. machine should be vertically designing .
 ### c. machine should be user-friendly.
-### d.  machine should be portable.
+### d. machine should be portable.
+### e. runs on electricity.
+### f. single color wax must be used.
+### g. two types of patterns must be used.
+### h. minimal amount of time should be required for carving.
+
 
 ## Identify client's objective
 |SL.no|Client's objectives|
