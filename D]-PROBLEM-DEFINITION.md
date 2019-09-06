@@ -12,7 +12,7 @@
 |3| What should be the cost of the wax carving machine| Rs. 4000 |No|No|Yes|
 |4| Should the machine run on electricity or battery or if necessary both|  Electricity  |No|Yes|No|
 |5| Should the battery be internal or external| External |Yes|No|No|
-|6| What kind of wax should be used for sculpting| General wax  |No|No|Yes|
+|6| What kind of wax should be used for sculpting| General wax  |No|Yes|No|
 |7| Can the left over wax be reused or not| Collected in a container   |Yes|No|No|
 |8| The wax used in the machine must be in different colours or in a single colour?  | Single colour  |No|Yes|No|
 |9| Is there any need of indication after the process or it will be done manually | Yes , a indication is needed after the process |Yes|No|No|
@@ -59,8 +59,8 @@
 2. Weight of the machine must be approximately 2-3 kg .
 
 ## Version 1.2.
-###  Design a wax carving machine for the client which must be safe, affordable, eco-friendly .The machine must cost around Rs. 4000 and should weigh approximately 2-3 kgs .
+###  Design a wax carving machine for the client which must be safe, portable, user- friendly and vertically designing.The machine must cost around Rs. 4000 and should weigh approximately 2-3 kgs .
 
 ## Version1.3. 
-### Design a wax carving machine for the client which must be safe,vertically designed, user-friendly and durable. The machine must cost around  Rs 4000 and weigh approximately 2-3 kgs. It should have a Bluetooth connectivity for the machine to work automatically,indication after process,collection must be done in container and it should be aesthetic for view..
+### Design a wax carving machine for the client which must be safe,vertically designed, user-friendly and durable. The machine must cost around  Rs 4000 and weigh approximately 2-3 kgs. It should have a Bluetooth connectivity for the machine to work automatically,indication after process,collection must be done in container ,it should have two types of patterns and should be aesthetic for view.
 
