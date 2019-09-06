@@ -7,21 +7,21 @@
 
 |S.NO| QUESTIONS | Answers| Functions| Objectives| Constraints|
 |------|---------|--------|----------|-----------|------------|
-|1| How should be the movement of the machine| Vertically designing|No|Yes|No|
-|2|What should be the weight of the machine|2-3kgs |No|No|Yes|
-|3| What should be the cost of the wax carving machine| Rs. 4000 |No|No|Yes|
-|4| Should the machine run on electricity or battery or if necessary both|  Electricity  |No|Yes|No|
-|5| Should the battery be internal or external| External |Yes|No|No|
-|6| What kind of wax should be used for sculpting| General wax  |No|Yes|No|
-|7| Can the left over wax be reused or not| Collected in a container   |Yes|No|No|
-|8| The wax used in the machine must be in different colours or in a single colour?  | Single colour  |No|Yes|No|
-|9| Is there any need of indication after the process or it will be done manually | Yes , a indication is needed after the process |Yes|No|No|
-|10| How many types of design or patterns are required for carving | Two types of patterns|No|Yes|No|
-|11| What must be dimensions of the machine| 2 feet X 2feet X 2feet|No|No|Yes|
-|12| Whether the machine should be portable or not| Yes , it should be portable|No|Yes|No|
-|13| Does the machine require any Bluetooth connection for 'on' or 'off'| Yes, Bluetooth connection is required |Yes|No|No|
-|14|How much time should the machine take to carve|Minimum amount of time|No|Yes|No|
-|15|What should be minimum age to handle the machine|17 years|No|No|Yes|
+|1| How should be the movement of the machine| Vertically designing||Yes||
+|2|What should be the weight of the machine|2-3kgs |||Yes|
+|3| What should be the cost of the wax carving machine| Rs. 4000 |||Yes|
+|4| Should the machine run on electricity or battery or if necessary both|  Electricity  ||Yes||
+|5| Should the battery be internal or external| External |Yes|||
+|6| What kind of wax should be used for sculpting| General wax  ||Yes||
+|7| Can the left over wax be reused or not| Collected in a container   |Yes|||
+|8| The wax used in the machine must be in different colours or in a single colour?  | Single colour  ||Yes||
+|9| Is there any need of indication after the process or it will be done manually | Yes , a indication is needed after the process |Yes|||
+|10| How many types of design or patterns are required for carving | Two types of patterns||Yes||
+|11| What must be dimensions of the machine| 2 feet X 2feet X 2feet|||Yes|
+|12| Whether the machine should be portable or not| Yes , it should be portable||Yes||
+|13| Does the machine require any Bluetooth connection for 'on' or 'off'| Yes, Bluetooth connection is required |Yes|||
+|14|How much time should the machine take to carve|Minimum amount of time||Yes||
+|15|What should be minimum age to handle the machine|17 years|||Yes|
 |16|What must be the service period of the machine (6 months or 1 year)|1 year|| |  Yes|
 
 
