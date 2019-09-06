@@ -122,6 +122,7 @@
 ### A relay is an electrically operated switch that can be turned on or off, letting the current go through or not, and can be controlled with low voltages, like the 5V provided by the Arduino pins.
 ### Controlling a relay module with the Arduino is as simple as controlling any other output as we’ll see later on.
 ### his relay module has two channels (those blue cubes). There are other models with one, four and eight channels. This module should be powered with 5V, which is appropriate to use with an Arduino. There are other relay modules that are powered using 3.3V, which is ideal for ESP32, ESP8266, and other microcontrollers.
+![relay module](https://github.com/G-division-2019-2020-odd/Repo-11/blob/master/share_-782509468.jpg)
 
 
 ## DC geared motor.
