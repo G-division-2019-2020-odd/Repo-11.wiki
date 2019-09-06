@@ -11,7 +11,7 @@
 |2|What should be the weight of the machine|2-3kgs |No|No|Yes|
 |3| What should be the cost of the wax carving machine| Rs. 4000 |No|No|Yes|
 |4| Should the machine run on electricity or battery or if necessary both|  Electricity  |No|Yes|No|
-|5| Should the battery be internal or external| External |No|Yes|No|
+|5| Should the battery be internal or external| External |Yes|No|No|
 |6| What kind of wax should be used for sculpting| General wax  |No|No|Yes|
 |7| Can the left over wax be reused or not| Collected in a container   |Yes|No|No|
 |8| The wax used in the machine must be in different colours or in a single colour?  | Single colour  |No|Yes|No|
