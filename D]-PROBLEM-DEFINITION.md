@@ -23,6 +23,7 @@
 |14|How much time should the machine take to carve|Minimum amount of time||Yes||
 |15|What should be minimum age to handle the machine|17 years|||Yes|
 |16|What must be the service period of the machine (6 months or 1 year)|1 year|| |  Yes|
+|17|Should the machine be safely secured from issues caused| It should be safely secured||yes||
 
 
 
