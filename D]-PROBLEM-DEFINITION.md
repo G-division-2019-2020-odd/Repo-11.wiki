@@ -1,7 +1,7 @@
 # Problem definition.
 ## Case study
 ### 1. Need statement: Wax carving machine.
-### 2. Designer: Shantaveer P Hiremath(703), Prapti Kamate(740), Puneet Savalgi(704), Rohit Nagnur(728).
+### 2. Designer: Shantaveer P Hiremath(703), Prapti Kamate(740), Puneet Savalgi(704), Rohit Naganur(728).
 ### 3. Client: Raghuraj Adi
 ### 4. Users: Industrialists.
 
@@ -14,7 +14,7 @@
 |5| Should the battery be internal or external| External |No|Yes|No|
 |6| What kind of wax should be used for sculpting| General wax  |No|No|Yes|
 |7| Can the left over wax be reused or not| Collected in a container   |Yes|No|No|
-|8| The wax used in the machine must be in different colours or in a single colour?  | Single colour  |
+|8| The wax used in the machine must be in different colours or in a single colour?  | Single colour  |No|Yes|No|
 |9| Is there any neYes|ed of indication after the process or it will be done manually | Yes , a indication is needed after the process |Yes|No|No|
 |10| How many types of design or patterns are required for carving | Two types of patterns|No|Yes|No|
 |11| What must be dimensions of the machine| 2 feet X 2feet X 2feet|No|No|Yes|
