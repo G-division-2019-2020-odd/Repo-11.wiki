@@ -19,7 +19,7 @@
 |10| How many types of design or patterns are required for carving | Two types of patterns|No|Yes|No|
 |11| What must be dimensions of the machine| 2 feet X 2feet X 2feet|No|No|Yes|
 |12| Whether the machine should be portable or not| Yes , it should be portable|No|Yes|No|
-|13| Does the machine require any Bluetooth connection for 'on' or 'off'||Yes|No|No|
+|13| Does the machine require any Bluetooth connection for 'on' or 'off'| Yes, Bluetooth connection is required |Yes|No|No|
 
 ## Following was the information obtained through the basic reasearch and client interaction.
 |S.No| Observations| Requirements|
