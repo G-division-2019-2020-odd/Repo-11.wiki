@@ -69,7 +69,7 @@
 ### 2. Weight of the machine must be approximately 2-3 kg.
 ### 3. Minimum age required for operating machine: 17
 ### 4. Service period: 1 year.
-### 5. Dimensions: 2*2*2
+### 5. Dimensions: 2X2X2
 
 ## Version 1.2.
 ###  Design a wax carving machine for the client which must be safe, portable, user- friendly and vertically designing.The machine must cost around Rs. 4000 and should weigh approximately 2-3 kgs .
