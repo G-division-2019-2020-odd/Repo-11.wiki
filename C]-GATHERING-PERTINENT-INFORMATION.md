@@ -118,6 +118,12 @@
 ### * industrial safety devices
 ### * wheel encoder
 
+## Relay module.
+### A relay is an electrically operated switch that can be turned on or off, letting the current go through or not, and can be controlled with low voltages, like the 5V provided by the Arduino pins.
+### Controlling a relay module with the Arduino is as simple as controlling any other output as we’ll see later on.
+### his relay module has two channels (those blue cubes). There are other models with one, four and eight channels. This module should be powered with 5V, which is appropriate to use with an Arduino. There are other relay modules that are powered using 3.3V, which is ideal for ESP32, ESP8266, and other microcontrollers.
+
+
 ## DC geared motor.
 ### A Direct Current (DC) motor is a rotating electrical device that converts direct current, of electrical energy, into mechanical energy. An Inductor (coil) inside the DC motor produces a magnetic field that creates rotary motion as DC voltage is applied to its terminal. Inside the motor is an iron shaft, wrapped in a coil of wire. This shaft contains two fixed, North and South, magnets on both sides which causes both a repulsive and attractive force, in turn, producing torque. ISL Products designs and manufactures both brushed DC motors and brushless DC motors.  We tailor our DC motors size and performance to meet your desired specs. 
 ![DC Motor](https://github.com/G-division-2019-2020-odd/Repo-11/blob/master/Fig-1-2-768x344.png)
