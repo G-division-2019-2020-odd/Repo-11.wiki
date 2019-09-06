@@ -175,6 +175,10 @@
 ### Voltage sources in a circuit may have fluctuations resulting in not providing fixed voltage outputs. A voltage regulator IC maintains the output voltage at a constant value. 7805 IC, a member of 78xx series of fixed linear voltage regulators used to maintain such fluctuations, is a popular voltage regulator integrated circuit (IC). The xx in 78xx indicates the output voltage it provides. 7805 IC provides +5 volts regulated power supply with provisions to add a heat sink.
 ### As you may have noticed, there is a significant difference between the input voltage & the output voltage of the voltage regulator. This difference between the input and output voltage is released as heat. The greater the difference between the input and output voltage, more the heat generated. If the regulator does not have a heat sink to dissipate this heat, it can get destroyed and malfunction. Hence, it is advisable to limit the voltage to a maximum of 2-3 volts above the output voltage. So, we now have 2 options. Either design your circuit so that the input voltage going into the regulator is limited to 2-3 volts above the output regulated voltage or place an appropriate heatsink, that can efficiently dissipate heat.
 ![7805 IC](https://github.com/G-division-2019-2020-odd/Repo-11/blob/master/download.jpg)
+# REFERENCES:
+### [WAX CARVING](https://en.wikipedia.org/wiki/Wax_carving)
+### [ARDUINO](https://en.wikipedia.org/wiki/Arduino_IDE)
+
 
 
 
