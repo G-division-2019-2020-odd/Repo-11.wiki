@@ -46,6 +46,11 @@
 |2|Vertically designing|
 |3|Portable|
 |4|User-friendly|
+|5|Runs on electricity|
+|6|General wax must be used|
+|7|Single color wax must be used|
+|8|Types of pattern|
+|9|Time management|
 
 
 ## Version 1.1.
