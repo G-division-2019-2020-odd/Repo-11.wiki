@@ -80,6 +80,12 @@
 ## Version 1.2.
 ###  Design a wax carving machine for the client which must be safe, portable, user- friendly and vertically designing.The machine must cost around Rs. 4000 and should weigh approximately 2-3 kgs .
 
+## 1.3. Identify the functions.
+### 1. Battery must be external.
+### 2. Left over wax must be collected in a container.
+### 3. There must be an indication after the completion of the process.
+### 4. There should be a bluetooth connection.
+
 ## Version1.3. 
 ### Design a wax carving machine for the client which must be safe,vertically designed, user-friendly and durable. The machine must cost around  Rs 4000 and weigh approximately 2-3 kgs. It should have a Bluetooth connectivity for the machine to work automatically,indication after process,collection must be done in container ,it should have two types of patterns and should be aesthetic for view.
 
