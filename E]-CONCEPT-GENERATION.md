@@ -4,3 +4,9 @@
 # USE CASE DIAGRAM:
 ![user case](https://github.com/G-division-2019-2020-odd/Repo-11/blob/master/EE.png)
 
+## LIST OF INPUT AND OUTPUT IN THE SYSTEMS:
+|INPUT|OUTPUT|
+|----------------|---------------|
+|wax|carved wax|
+|electricity|heat and mechanical energy|
+|data|mechanical energy|
