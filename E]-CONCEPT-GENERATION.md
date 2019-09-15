@@ -23,4 +23,4 @@
 |FUNCTIONS| MEAN-1|MEAN-2|MEAN-3|MEAN-4|
 |--------------|--------------------------|------------------------|--------------------------|-------------------------|
 |POWER|![BATTERY](https://github.com/G-division-2019-2020-odd/Repo-11/blob/master/battery.jpg)|![ELECTRICITY](https://github.com/G-division-2019-2020-odd/Repo-11/blob/master/electricity.jpg)|![INTERNAL](https://github.com/G-division-2019-2020-odd/Repo-11/blob/master/external.jpg)|![INTERNAL](https://github.com/G-division-2019-2020-odd/Repo-11/blob/master/internal.jpg)|
-|CLEANING|
+|CLEANING|![ab](https://github.com/G-division-2019-2020-odd/Repo-11/blob/master/air%20blower.jpg)|![container](https://github.com/G-division-2019-2020-odd/Repo-11/blob/master/container.jpg)|![wiper](https://github.com/G-division-2019-2020-odd/Repo-11/blob/master/wiper.jpg)|
