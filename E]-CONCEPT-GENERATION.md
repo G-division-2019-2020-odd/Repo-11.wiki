@@ -22,4 +22,4 @@
 
 |FUNCTIONS| MEAN-1|MEAN-2|MEAN-3|MEAN-4|
 |--------------|--------------------------|------------------------|--------------------------|-------------------------|
-|POWER|
+|POWER|![BATTERY](https://github.com/G-division-2019-2020-odd/Repo-11/blob/master/battery.jpg)
