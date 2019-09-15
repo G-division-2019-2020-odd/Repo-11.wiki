@@ -13,3 +13,12 @@
 
 ## BLOCK DIAGRAM:
 ![BLOK DIGRAM](https://github.com/G-division-2019-2020-odd/Repo-11/blob/master/Untitled.png)
+
+## List of main functions of the system:
+### 1. External battery
+### 2. Container for collecting the wax
+### 3. Indicator after the completion of the process
+### 4. There should be bluetooth connection
+
+|FUNCTIONS| MEAN-1|MEAN-2|MEAN-3|MEAN-4|
+|--------------|--------------------------|------------------------|--------------------------|-------------------------|
