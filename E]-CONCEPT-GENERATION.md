@@ -20,6 +20,9 @@
 ### 3. Indicator after the completion of the process
 ### 4. There should be bluetooth connection
 
+## GLASS BOX
+![glass box](https://github.com/G-division-2019-2020-odd/Repo-11/blob/master/cluster%20box.png)
+
 ## MORPHOLOGICAL CHART:
 
 |FUNCTIONS| MEAN-1|MEAN-2|MEAN-3|MEAN-4|
