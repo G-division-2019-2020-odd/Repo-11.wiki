@@ -20,6 +20,8 @@
 ### 3. Indicator after the completion of the process
 ### 4. There should be bluetooth connection
 
+## MORPHOLOGICAL CHART:
+
 |FUNCTIONS| MEAN-1|MEAN-2|MEAN-3|MEAN-4|
 |--------------|--------------------------|------------------------|--------------------------|-------------------------|
 |POWER|![BATTERY](https://github.com/G-division-2019-2020-odd/Repo-11/blob/master/battery.jpg)|![ELECTRICITY](https://github.com/G-division-2019-2020-odd/Repo-11/blob/master/electricity.jpg)|![INTERNAL](https://github.com/G-division-2019-2020-odd/Repo-11/blob/master/external.jpg)|![INTERNAL](https://github.com/G-division-2019-2020-odd/Repo-11/blob/master/internal.jpg)|
