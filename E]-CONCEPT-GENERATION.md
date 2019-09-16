@@ -22,6 +22,7 @@
 
 ## FUNCTIONAL TREE:
 ![FT](https://github.com/G-division-2019-2020-odd/Repo-11/blob/master/FT1.pngFT)
+![SUB FT](https://github.com/G-division-2019-2020-odd/Repo-11/blob/master/ft2.png)
 
 
 ## GLASS BOX
