@@ -12,7 +12,7 @@
 |data|mechanical energy|
 
 ## BLACK BOX DIAGRAM:
-![BLOK DIGRAM](https://github.com/G-division-2019-2020-odd/Repo-11/blob/master/Untitled.png)
+
 
 ## List of main functions of the system:
 ### 1. External battery
