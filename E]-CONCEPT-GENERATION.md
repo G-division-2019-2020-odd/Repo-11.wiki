@@ -12,6 +12,7 @@
 |data|mechanical energy|
 
 ## BLACK BOX DIAGRAM:
+![black box](https://github.com/G-division-2019-2020-odd/Repo-11/blob/master/black%20ox.png)
 
 
 ## List of main functions of the system:
