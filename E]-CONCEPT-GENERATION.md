@@ -30,6 +30,7 @@
 
 
 ## GLASS BOX
+![glass box](https://github.com/G-division-2019-2020-odd/Repo-11/blob/master/glass%20box.png)
 
 
 ## MORPHOLOGICAL CHART:
