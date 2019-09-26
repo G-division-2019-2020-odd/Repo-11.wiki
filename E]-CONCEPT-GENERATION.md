@@ -23,6 +23,7 @@
 
 ## FUNCTIONAL TREE:
 ![FT](https://github.com/G-division-2019-2020-odd/Repo-11/blob/master/FT1.png)
+![function tree](https://github.com/G-division-2019-2020-odd/Repo-11/blob/master/function%20tree.png)
 
 
 
