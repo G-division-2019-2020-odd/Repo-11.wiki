@@ -15,8 +15,8 @@
 # PUGH Chart
 | OBJECTIVES| Design 1| Design 2| Design 3| Design 4|
 |---------------|-------|------|--------|-------|
-|Safety| -- | - |  DATUM| -- |
-| Power consumption| -  |  + |  DATUM|   --|
+|Safety| -- | - |  DATUM| --|
+| Power consumption| - |  + |  DATUM|  --|
 |Portability| -- | ++ | DATUM| - |
 |Movement of the table company| - |-  | DATUM|  +|
 |Cost| + | ++ | DATUM| - |
