@@ -20,3 +20,6 @@
 |Portability|  |  | DATUM|  |
 |Movement of the table company|  |  | DATUM|  |
 |Cost|  |  | DATUM|  |
+|- SCORE|  |  | 0 |  |
+|+ SCORE|  |  | 0 |  |
+|TOTAL|  |  | 0|  |
