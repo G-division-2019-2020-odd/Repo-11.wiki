@@ -12,3 +12,11 @@
 |Portability|5|
 |Movement of the table company|3|
 |Cost|2|
+# PUGH Chart
+| OBJECTIVES| Design 1| Design 2| Design 3| Design 4|
+|---------------|-------|------|--------|-------|
+|Safety|  |  |  DATUM|  |
+| Power consumption|   |   |  DATUM|   |
+|Portability|  |  | DATUM|  |
+|Movement of the table company|  |  | DATUM|  |
+|Cost|  |  | DATUM|  |
