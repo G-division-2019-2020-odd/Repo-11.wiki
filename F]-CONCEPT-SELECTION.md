@@ -23,3 +23,6 @@
 |- SCORE| -35 |-16  | 0 | -35 |
 |+ SCORE| +2 | +10 | 0 | +3 |
 |TOTAL| -33 | -6 | 0|-32  |
+
+
+## The best concept selected is Design 3
