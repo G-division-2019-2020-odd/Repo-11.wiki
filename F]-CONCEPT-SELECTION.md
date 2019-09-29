@@ -15,14 +15,14 @@
 # PUGH Chart
 | OBJECTIVES| Design 1| Design 2| Design 3| Design 4|
 |---------------|-------|------|--------|-------|
-|Safety| -- | - |  DATUM| --|
+|Safety| -- | - |  DATUM| +|
 | Power consumption| - |  + |  DATUM|  --|
 |Portability| -- | - | DATUM| - |
 |Movement of the table company| - |-  | DATUM|  +|
 |Cost| + | ++ | DATUM| - |
-|- SCORE| -35 |-16  | 0 | -35 |
-|+ SCORE| +2 | +10 | 0 | +3 |
-|TOTAL| -33 | -6 | 0|-32  |
+|- SCORE| -35 |-16  | 0 | -19 |
+|+ SCORE| +2 | +10 | 0 | +9|
+|TOTAL| -33 | -6 | 0|-10|
 
 
 ## The best concept selected is Design 3
@@ -38,3 +38,8 @@
 | | Portability|-| It requires a support for the system to be placed|
 |  | Movement of the table company|-| The movement is limited only to the up and down positions|
 | | Cost|++| It is cost effective as it requires only few parts for its manufacturing|
+|4| Safety|+| It is safe compared to others as the rotatory tool is fixed in its position and only the table company moves|
+|  | Power consumption|--| It requires a lot of power to run, as many motors are involved in running the system|
+| | Portability|-|It requires a support for system to be placed|
+| | Movement of the table company|+| The table company moves in all the directions possible|
+| | Cost|-| As it involves much complex mechanism, the cost is higher|
