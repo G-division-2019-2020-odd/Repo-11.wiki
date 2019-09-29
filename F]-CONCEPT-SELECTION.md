@@ -26,3 +26,5 @@
 
 
 ## The best concept selected is Design 3
+| Design no| Objectives| Score| Justification|
+|--------|---------------------|--------|------------------------------------------------------------------------|
