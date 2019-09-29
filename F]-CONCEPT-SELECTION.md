@@ -28,3 +28,9 @@
 ## The best concept selected is Design 3
 | Design no| Objectives| Score| Justification|
 |--------|---------------------|--------|------------------------------------------------------------------------|
+| 1| Safety|--| The rotatory tool is very sharp and loose, which might harm the user|
+| | Power consumption| - |As the rotatory tool is sharp and it takes lot of time to carve, power consumption is more than the datum|
+| | Portability|--| It requires a support for the system to be places|
+| | Movement of the table company| the movement of the table company is restricted to left and right positions|
+|  | Cost|It is cost effective as it requires parts that are easy to make and available |
+|  2|
