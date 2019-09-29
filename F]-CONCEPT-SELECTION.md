@@ -17,7 +17,7 @@
 |---------------|-------|------|--------|-------|
 |Safety| -- | - |  DATUM| --|
 | Power consumption| - |  + |  DATUM|  --|
-|Portability| -- | ++ | DATUM| - |
+|Portability| -- | - | DATUM| - |
 |Movement of the table company| - |-  | DATUM|  +|
 |Cost| + | ++ | DATUM| - |
 |- SCORE|  |  | 0 |  |
