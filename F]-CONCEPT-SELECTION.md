@@ -2,6 +2,8 @@
 ![d1](https://github.com/G-division-2019-2020-odd/Repo-11/blob/master/IMG_20190930_141307.jpg)
 ## design
 ![d2](https://github.com/G-division-2019-2020-odd/Repo-11/blob/master/IMG_20190930_141426.jpg)
+## design
+![d3](https://github.com/G-division-2019-2020-odd/Repo-11/blob/master/IMG_20190930_141354.jpg)
 # Identified and prioritized objectives
 ### * Safety
 ### * Power consumption
