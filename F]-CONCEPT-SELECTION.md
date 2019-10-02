@@ -1,10 +1,11 @@
-## Design
+#  Concept Design
+## Design 1
 ![d1](https://github.com/G-division-2019-2020-odd/Repo-11/blob/master/IMG_20190930_141307.jpg)
-## design
+## Design 2
 ![d2](https://github.com/G-division-2019-2020-odd/Repo-11/blob/master/IMG_20190930_141426.jpg)
-## design
+## Design 3
 ![d3](https://github.com/G-division-2019-2020-odd/Repo-11/blob/master/IMG_20190930_141354.jpg)
-## design
+## Design 4
 ![d4](https://github.com/G-division-2019-2020-odd/Repo-11/blob/master/IMG_20190930_141459.jpg)
 # Identified and prioritized objectives
 ### * Safety
