@@ -16,7 +16,7 @@
 |adaptor(12v)| | 1|
 
 ## Flow chart
-
+![ff](https://github.com/G-division-2019-2020-odd/Repo-11/blob/master/flowchart.png)
 ## Circuit Diagram
 ![circuit diagram](https://github.com/G-division-2019-2020-odd/Repo-11/blob/master/cc.jpg)
 
