@@ -15,3 +15,6 @@
 |acrylic sheet(mm)|  | 1|
 |adaptor(12v)| | 1|
 
+## Circuit Diagram
+
+
