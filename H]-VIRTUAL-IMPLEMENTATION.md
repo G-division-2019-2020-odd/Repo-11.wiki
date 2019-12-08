@@ -1,7 +1,7 @@
 ## Bill of materials.
 |Part Name| Material| Quantity|
 |--------------------|-----------------------|--------------------------|
-| foam sheet(8mm)|foam|60x60|
+| foam sheet(12mm)|foam|60x60|
 |Bearing|steel|2|
 |lead screw|steel|2|
 |dc motor(60 rpm)| |2|
