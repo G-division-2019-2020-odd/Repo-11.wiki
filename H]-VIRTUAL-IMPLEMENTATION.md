@@ -15,6 +15,8 @@
 |acrylic sheet(mm)|  | 1|
 |adaptor(12v)| | 1|
 
+## Flow chart
+
 ## Circuit Diagram
 ![circuit diagram](https://github.com/G-division-2019-2020-odd/Repo-11/blob/master/cc.jpg)
 
