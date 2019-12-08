@@ -2,8 +2,8 @@
 |Part Name| Material| Quantity|
 |--------------------|-----------------------|--------------------------|
 | foam sheet(12mm)|foam|60x60|
-|Bearing|steel|2|
-|lead screw|steel|2|
+|Bearing|steel|3|
+|lead screw|steel|3|
 |dc motor(60 rpm)| |2|
 |motor coupling|aluminium|3|
 |dc motor(300 rpm)|  | 2|
