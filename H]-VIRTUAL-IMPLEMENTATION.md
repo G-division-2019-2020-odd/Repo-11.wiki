@@ -14,7 +14,7 @@
 |Arduino mega 2560| | 1|
 |acrylic sheet(mm)|  | 1|
 |adaptor(12v)| | 1|
-
+|end milling tool|metal|1|
 ## Flow chart
 ![ff](https://github.com/G-division-2019-2020-odd/Repo-11/blob/master/flowchart.png)
 ## Circuit Diagram
