@@ -29,6 +29,7 @@
 
 ![duvzhj](https://github.com/G-division-2019-2020-odd/Repo-11/blob/master/3D4.jpeg)
 
+![dfkjn](https://github.com/G-division-2019-2020-odd/Repo-11/blob/master/3d5.jpeg)
 
 ## 3D Model
 ![m](https://github.com/G-division-2019-2020-odd/Repo-11/blob/master/WhatsApp%20Image%202019-12-08%20at%2010.16.17%20PM.jpeg)
