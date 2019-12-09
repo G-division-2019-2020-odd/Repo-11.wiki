@@ -20,6 +20,16 @@
 ## Circuit Diagram
 ![circuit diagram](https://github.com/G-division-2019-2020-odd/Repo-11/blob/master/cc.jpg)
 
+## 3D Model Parts
+![jkd](https://github.com/G-division-2019-2020-odd/Repo-11/blob/master/3D1.jpeg)
+
+![xcjvn](https://github.com/G-division-2019-2020-odd/Repo-11/blob/master/3D2.jpeg)
+
+![sdjgn](https://github.com/G-division-2019-2020-odd/Repo-11/blob/master/3D3.jpeg)
+
+![duvzhj](https://github.com/G-division-2019-2020-odd/Repo-11/blob/master/3D4.jpeg)
+
+
 ## 3D Model
 ![m](https://github.com/G-division-2019-2020-odd/Repo-11/blob/master/WhatsApp%20Image%202019-12-08%20at%2010.16.17%20PM.jpeg)
 
